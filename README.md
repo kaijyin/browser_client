@@ -90,3 +90,9 @@ python -m pytest
 ```bash
 BROWSER_CLIENT_LIVE=1 python -m pytest -m live
 ```
+
+`alive` 是同一组真实网络可用性测试的别名：
+
+```bash
+BROWSER_CLIENT_LIVE=1 python -m pytest -m alive
+```

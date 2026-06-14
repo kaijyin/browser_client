@@ -142,5 +142,7 @@ def baidu_blocked_html() -> str:
 
 
 def pytest_runtest_setup(item: pytest.Item) -> None:
-    if "live" in item.keywords and os.getenv("BROWSER_CLIENT_LIVE") != "1":
-        pytest.skip("set BROWSER_CLIENT_LIVE=1 to run live network tests")
+    if (
+        "live" in item.keywords or "alive" in item.keywords
+    ) and os.getenv("BROWSER_CLIENT_LIVE") != "1":
+        pytest.skip("set BROWSER_CLIENT_LIVE=1 to run live/alive network tests")

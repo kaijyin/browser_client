@@ -26,4 +26,5 @@ addopts = "-ra"
 testpaths = ["tests"]
 markers = [
     "live: tests that access google.com or www.baidu.com over the network",
+    "alive: alias for live network availability tests",
 ]
